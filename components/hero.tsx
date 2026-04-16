@@ -1,8 +1,8 @@
 "use client";
 import { motion } from "framer-motion";
 
-export default function Hero() {
-  return (
+export default function Hero({ name }: { name?: string }) {
+      return (
     <section className="relative h-screen w-full flex flex-col items-center justify-center overflow-hidden px-4 bg-[#F9F9F7]">
       {/* Leonardo.ai Background - Tekstur Kertas & Gold Lines */}
       <div 
